@@ -2,4 +2,4 @@
 <br>
 this is my first git repository
 <br>
-Author - Rupendra
+Author - Rupendra Duwadi
